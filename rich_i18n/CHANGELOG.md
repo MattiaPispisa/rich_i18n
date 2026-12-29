@@ -1,3 +1,12 @@
+## [0.1.4](https://github.com/MattiaPispisa/rich_i18n/tree/rich_i18n-v0.1.4/rich_i18n)
+**Date:** 2026-12-29
+
+[compare to previous release](https://github.com/MattiaPispisa/rich_i18n/compare/rich_i18n-v0.1.3...rich_i18n-v0.1.4)
+
+### Changed
+
+- chore: support `xml` 7 (`>=6.3.0 <8.0.0`).
+
 ## [0.1.3](https://github.com/MattiaPispisa/rich_i18n/tree/rich_i18n-v0.1.3/rich_i18n)
 **Date:** 2026-01-22
 
